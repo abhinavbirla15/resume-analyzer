@@ -1,0 +1,1 @@
+A smart Resume Analyzer that extracts skills from a candidate’s resume (PDF) and compares them against a Job Description, providing category-wise skill matching and an overall skill match percentage.
